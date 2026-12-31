@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Please cite the journal article when using the calculations or data."
+type: software
+title: "plate-mim-disorder: MATLAB companion to the cantilever plate study"
+authors:
+  - name: "plate-mim-disorder contributors"
+preferred-citation:
+  type: article
+  title: "Multimode Vibration Attenuation and Absorption in a Plate With Disordered Dissipative Resonators"
+  journal: "Journal of Vibration and Acoustics"
+  year: 2026
+  doi: "10.1002/jova.70000"
+  authors:
+    - family-names: Wei
+      given-names: Rongyao
+    - family-names: Chen
+      given-names: Jiaji
+    - family-names: Xie
+      given-names: Longxiang
+    - family-names: Wu
+      given-names: Jinhui
+    - family-names: Ding
+      given-names: Dingli
+    - family-names: Zhao
+      given-names: Jianlei
+    - family-names: Jiang
+      given-names: Heng
+    - family-names: Huang
+      given-names: Guoliang

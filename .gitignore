@@ -1,0 +1,37 @@
+# Output and caches
+/results/
+/outputs/
+slprj/
+*.asv
+*.m~
+*.mex*
+*.autosave
+*.mat
+*.class
+*.status
+*.mphbin
+*.mphlock
+*.fig
+*.log
+*.tmp
+__pycache__/
+*.pyc
+# Local documents and raw workbooks stay outside the source distribution.
+*.xlsx
+*.xls
+*.opju
+*.mph
+*.docx
+*.pptx
+*.pdf
+*.zip
+*.tex
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
